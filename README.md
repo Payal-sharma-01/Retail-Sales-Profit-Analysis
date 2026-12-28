@@ -95,7 +95,7 @@ Retail-Sales-Profit-Analysis/
 ## 📊 Dashboard Preview
 
 The project includes an Excel dashboard and Python visualizations to present the analysis in an easy-to-understand format.
-
+![Retail Dashboard](Retail_Dashboard_Pro.png)
 ---
 
 ## 🎯 Project Objective
