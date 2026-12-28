@@ -97,7 +97,28 @@ Retail-Sales-Profit-Analysis/
 The project includes an Excel dashboard and Python visualizations to present the analysis in an easy-to-understand format.
 ![Retail Dashboard](Retail_Dashboard_Pro.png)
 ---
+## 📉 Python Data Visualizations
 
+### Category-wise Sales
+![Category Sales](Python_Charts/Category_Sales.png)
+
+### Category-wise Profit
+![Category Profit](Python_Charts/Category_Profit.png)
+
+### Top 10 Products
+![Top Products](Python_Charts/Top_10_Products.png)
+
+### Monthly Sales Trend
+![Monthly Sales](Python_Charts/Monthly_Sales_Trend.png)
+
+### City-wise Sales
+![City Sales](Python_Charts/City_Wise_Sales.png)
+
+### City-wise Profit
+![City Profit](Python_Charts/City_Wise_Profit.png)
+
+### Payment Mode Analysis
+![Payment Mode](Python_Charts/Payment_Mode.png)
 ## 🎯 Project Objective
 
 The main objective of this project is to practice real-world data analysis skills and understand how Excel, SQL, and Python can be used together to analyze business data.
